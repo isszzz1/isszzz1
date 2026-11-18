@@ -1,182 +1,82 @@
-<!--
-  COMPUTER SCIENCE STUDENT PROFILE README
-  Replace every [BRACKETED PLACEHOLDER] and YOUR_* value before publishing.
-  Remove rows, badges, cards, and sections that do not reflect your real work.
-  The banner, typing line, icons, and statistic cards are served by third parties.
--->
+<h1 align="center">Muhammad Iskandar Zulkarnain</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,55:14213D,100:00C2A8&height=190&section=header&text=YOUR%20NAME&fontSize=46&fontColor=E6FFFA&fontAlignY=38&desc=COMPUTER%20SCIENCE%20STUDENT%20%C2%B7%20BUILDER%20%C2%B7%20LEARNER&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Computer science profile banner" />
+  <strong>Computer Science undergraduate</strong><br>
+  Universiti Teknologi Malaysia &nbsp;·&nbsp; Johor, Malaysia
 </p>
-
-<div align="center">
-
-<h1>Hey, I'm [YOUR NAME] <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="28" alt="Waving hand" /></h1>
-
-<p><strong>Computer Science Student</strong> · [YOUR UNIVERSITY OR SCHOOL] · [EXPECTED GRADUATION YEAR]</p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=00C2A8&center=true&vCenter=true&width=720&lines=learning+the+fundamentals%2C+building+the+future.;turning+curiosity+into+working+software.;currently+exploring%3A+YOUR+CURRENT+FOCUS" alt="Animated introduction" />
-
-<p>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=E6FFFA" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL_ADDRESS"><img src="https://img.shields.io/badge/Email-00A896?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-</div>
-
-```text
-┌─[student@github]─[~/portfolio]
-└──╼ $ whoami
-[YOUR NAME] — a [YEAR OF STUDY] Computer Science student interested in [YOUR INTERESTS].
-I build [THE TYPES OF THINGS YOU BUILD] and am growing toward [YOUR CAREER GOAL].
-```
 
 <p align="center">
-  <a href="#about-me"><img src="https://img.shields.io/badge/01_ABOUT-00A896?style=flat-square" alt="About Me" /></a>
-  <a href="#cs-toolkit"><img src="https://img.shields.io/badge/02_TOOLKIT-14213D?style=flat-square" alt="CS Toolkit" /></a>
-  <a href="#currently-exploring"><img src="https://img.shields.io/badge/03_EXPLORING-00A896?style=flat-square" alt="Currently Exploring" /></a>
-  <a href="#project-lab"><img src="https://img.shields.io/badge/04_PROJECTS-14213D?style=flat-square" alt="Project Lab" /></a>
-  <a href="#github-dashboard"><img src="https://img.shields.io/badge/05_DASHBOARD-00A896?style=flat-square" alt="GitHub Dashboard" /></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/06_CONNECT-14213D?style=flat-square" alt="Connect" /></a>
+  <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&amp;weight=500&amp;size=23&amp;duration=2500&amp;pause=1200&amp;color=63D5C4&amp;background=111D30&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=700&amp;height=72&amp;lines=From+physical+science+to+computer+networks." width="700" alt="From physical science to computer networks.">
 </p>
 
----
+<p align="center">
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/Featured_projects-16675F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Featured projects"></a>
+  <a href="#research-interests"><img src="https://img.shields.io/badge/Research_interests-203450?style=for-the-badge" alt="Research interests"></a>
+  <a href="#contact-information"><img src="https://img.shields.io/badge/Get_in_touch-203450?style=for-the-badge" alt="Get in touch"></a>
+</p>
 
 ## About Me
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Academic profile</h3>
-      <ul>
-        <li><strong>Program:</strong> [DEGREE PROGRAM]</li>
-        <li><strong>Institution:</strong> [UNIVERSITY OR SCHOOL]</li>
-        <li><strong>Expected graduation:</strong> [MONTH / YEAR]</li>
-        <li><strong>Location:</strong> [CITY, COUNTRY / REMOTE]</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ In my developer era</h3>
-      <ul>
-        <li>🔭 Building: [PROJECT OR GOAL]</li>
-        <li>🌱 Learning: [TOPIC OR TECHNOLOGY]</li>
-        <li>🧠 Practising: [CS FUNDAMENTAL OR SKILL]</li>
-        <li>🤝 Open to: [INTERNSHIPS / COLLABORATION / MENTORSHIP]</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+I’m in my first year of UTM’s **Bachelor of Computer Science (Computer Networks and Security) with Honours**. I practise programming in Java and C++, and I’d like to put those skills to work on networking projects. As I gain experience, I also want to earn professional certifications in the field.
 
-## CS Toolkit
+<!-- Optional experience entry
+In [role] at [organization], I [describe one specific contribution].
+-->
 
-<p align="center">
-  <!--
-    Replace the placeholder list with skill-icons.dev identifiers for tools you use.
-    Example: i=python,java,cpp,git,github,vscode
-    Uncomment this line only after replacing the value.
-    <img src="https://skillicons.dev/icons?i=REPLACE_WITH_YOUR_TECHNOLOGIES&theme=dark&perline=8" alt="Technology icons" />
-  -->
+## Featured Projects
+
+### Professional Development Portfolio
+
+I built a single-page website to share my path from physical science to computing. An education timeline traces that path, and visitors can jump straight to my skills and career goals. On mobile, the menu button reports its expanded state to screen readers, and the menu closes when a visitor selects a section.
+
+`HTML` &nbsp; `CSS` &nbsp; `JavaScript`
+
+[Visit the portfolio ↗](https://isszzz1.github.io/) &nbsp;·&nbsp; [Browse the source](https://github.com/isszzz1/isszzz1.github.io) &nbsp;·&nbsp; [Read the menu code](https://github.com/isszzz1/isszzz1.github.io/blob/main/script.js)
+
+<!-- Optional additional project
+### [Project name]
+
+[Who the project helps and what it lets them do.] [A specific feature you implemented.]
+
+[Add your repository or demo URL here.]
+-->
+
+## Technical Skills
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,github,vscode&amp;theme=dark" height="44" alt="Java, C++, GitHub and Visual Studio Code">
 </p>
 
-| Domain | My tools |
+| Area | How I use it |
 | --- | --- |
-| **Languages** | `[LANGUAGE 1]` · `[LANGUAGE 2]` · `[LANGUAGE 3]` |
-| **Development** | `[FRAMEWORK / LIBRARY]` · `[VERSION CONTROL]` · `[EDITOR / IDE]` |
-| **Data & systems** | `[DATABASE]` · `[CLOUD / PLATFORM]` · `[SYSTEM / TOOL]` |
-| **CS foundations** | `[DATA STRUCTURES]` · `[ALGORITHMS]` · `[OOP / OS / NETWORKS]` |
+| **Programming** | Java and C++ for practising problem-solving and programming fundamentals. |
+| **Web development** | HTML for page structure, CSS for responsive layouts, and JavaScript for interactions in my portfolio. |
+| **Tools** | Visual Studio Code for editing and GitHub for managing and sharing my work. |
 
-## Currently Exploring
+## Research Interests
 
-<!-- Keep these only if they genuinely reflect what you are studying or investigating. -->
+- **Computer networks** — When I open my portfolio, how does a packet find its way from my laptop to the server?
+- **Cybersecurity** — When the server replies, how does my browser verify its identity and keep our exchange private?
 
-<p>
-  <img src="https://img.shields.io/badge/TOPIC__1-00A896?style=for-the-badge" alt="Current topic 1 placeholder" />
-  <img src="https://img.shields.io/badge/TOPIC__2-14213D?style=for-the-badge" alt="Current topic 2 placeholder" />
-  <img src="https://img.shields.io/badge/TOPIC__3-00A896?style=for-the-badge" alt="Current topic 3 placeholder" />
-</p>
-
-```text
-current_focus = "[WHAT YOU ARE LEARNING OR RESEARCHING]"
-next_milestone = "[A PROJECT, COURSE, OR SKILL GOAL]"
-why_it_matters = "[THE PROBLEM OR QUESTION THAT INTERESTS YOU]"
-```
-
-## Project Lab
-
-<!-- Substitute real project names, descriptions, stacks, and working links. Delete unused cards. -->
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧪 [PROJECT NAME 1]</h3>
-      <p>[What this project does, who it is for, and why it is useful.]</p>
-      <p><code>[TECH 1]</code> <code>[TECH 2]</code> <code>[TECH 3]</code></p>
-      <p><strong>My contribution:</strong> [What you built, designed, or learned.]</p>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_1">View source →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ [PROJECT NAME 2]</h3>
-      <p>[A clear one-sentence description of the problem and solution.]</p>
-      <p><code>[TECH 1]</code> <code>[TECH 2]</code> <code>[TECH 3]</code></p>
-      <p><strong>My contribution:</strong> [What you built, designed, or learned.]</p>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_2">View source →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📚 [PROJECT NAME 3]</h3>
-      <p>[A concise description of this academic, personal, or open-source project.]</p>
-      <p><code>[TECH 1]</code> <code>[TECH 2]</code> <code>[TECH 3]</code></p>
-      <p><strong>My contribution:</strong> [What you built, designed, or learned.]</p>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_3">View source →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚀 Next build</h3>
-      <p>[A short description of a project you plan to start. Remove this card if you prefer only completed work.]</p>
-      <p><code>[POSSIBLE TECH 1]</code> <code>[POSSIBLE TECH 2]</code></p>
-      <p><strong>Learning goal:</strong> [What you hope to learn by building it.]</p>
-    </td>
-  </tr>
-</table>
-
-## GitHub Dashboard
-
-<!-- Replace YOUR_GITHUB_USERNAME with your exact GitHub username in all image URLs. -->
+## GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0B1020&title_color=00C2A8&text_color=D5E7EB&icon_color=00C2A8&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0B1020&title_color=00C2A8&text_color=D5E7EB" alt="Most used GitHub languages" />
+  <a href="https://github.com/isszzz1?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=isszzz1&amp;theme=github_dark&amp;bg_color=111D30&amp;title_color=63D5C4&amp;text_color=F3F6FC&amp;icon_color=7B9CFF&amp;border_color=263852" width="340" alt="GitHub contribution statistics for isszzz1"></a>
+  <a href="https://github.com/isszzz1?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=isszzz1&amp;theme=github_dark&amp;bg_color=111D30&amp;title_color=63D5C4&amp;text_color=F3F6FC&amp;border_color=263852" width="340" alt="Top languages by repository count for isszzz1"></a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0B1020&ring=00C2A8&fire=F4A261&currStreakLabel=00C2A8&sideLabels=D5E7EB&dates=91A5AD" alt="GitHub contribution streak" />
-</p>
+[View contribution history](https://github.com/isszzz1?tab=overview) &nbsp;·&nbsp; [Explore public repositories](https://github.com/isszzz1?tab=repositories)
 
-<sub>These cards use public GitHub repository and activity data. The language card reflects repository code, not necessarily your overall proficiency.</sub>
+## Achievements
 
-## Milestones & Activities
+**May 2026** &nbsp;·&nbsp; Completed my pre-university studies in the Physical Science stream at **Johor Matriculation College**.
 
-<!-- Add only verifiable achievements, coursework, competition results, certificates, communities, or talks. -->
+<!-- Optional award or certification
+**[Month and year]** · [Award or credential], [issuing organization]. [Add a public credential URL if available.]
+-->
 
-- 🏆 **[ACHIEVEMENT / AWARD / COMPETITION]** — [ORGANIZATION OR CONTEXT], [YEAR] · [LINK, IF PUBLIC]
-- 📜 **[CERTIFICATION / COURSE / RECOGNITION]** — [ISSUER], [YEAR] · [LINK, IF PUBLIC]
-- 👥 **[COMMUNITY / CLUB / EVENT / VOLUNTEERING]** — [YOUR ROLE OR CONTRIBUTION], [YEAR] · [LINK, IF PUBLIC]
+## Contact Information
 
-## Connect
+If you’re studying networks or security too, I’d be glad to compare notes.
 
-I’d be glad to connect about **[AREAS YOU WANT TO DISCUSS]**. Reach me through:
-
-<p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-YOUR_LINKEDIN_HANDLE-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL_ADDRESS"><img src="https://img.shields.io/badge/Email-YOUR_EMAIL_ADDRESS-00A896?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-14213D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</p>
-
-<p align="center">
-  <i>“[A short quote, principle, or personal mantra you genuinely use — or remove this line.]”</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2A8,50:14213D,100:0B1020&height=110&section=footer" width="100%" alt="Profile footer" />
-</p>
+[zulkarnain07@graduate.utm.my](mailto:zulkarnain07@graduate.utm.my) &nbsp;·&nbsp; [@isszzz1 on GitHub](https://github.com/isszzz1)
